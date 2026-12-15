@@ -1,0 +1,11 @@
+model,nominal_context_tokens,estimated_context_tokens,records,task,seed,expected,method,score,seconds,input_tokens,output_tokens,total_tokens,lm_calls_recorded,status,answer
+meta/muse-ember-1.1:free,8192,8222,450,Aggregation,42,"24,16396",ChainOfThought,1.0,88.54,8473,17190,25663,1,ok,"24,16396"
+meta/muse-ember-1.1:free,8192,8222,450,Aggregation,42,"24,16396",RLM,1.0,32.95,18303,3009,21312,4,ok,"24,16396"
+meta/muse-ember-1.1:free,32768,32774,1789,Aggregation,42,"24,16396",ChainOfThought,1.0,209.79,33025,49972,82997,1,ok,"24,16396"
+meta/muse-ember-1.1:free,32768,32774,1789,Aggregation,42,"24,16396",RLM,1.0,23.45,15158,3365,18523,4,ok,"24,16396"
+meta/muse-ember-1.1:free,65536,65576,3575,Aggregation,42,"24,16396",ChainOfThought,,547.77,131675,131386,263061,2,AdapterParseError,
+meta/muse-ember-1.1:free,65536,65576,3575,Aggregation,42,"24,16396",RLM,1.0,19.13,10325,2894,13219,3,ok,"24,16396"
+meta/muse-ember-1.1:free,131072,131113,7147,Aggregation,42,"24,16396",ChainOfThought,,590.23,131366,65536,196902,1,LMTransportError,
+meta/muse-ember-1.1:free,131072,131113,7147,Aggregation,42,"24,16396",RLM,1.0,25.85,19163,4162,23325,4,ok,"24,16396"
+meta/muse-ember-1.1:free,524288,524291,28568,Aggregation,42,"24,16396",ChainOfThought,0.0,436.38,1049115,94169,1143284,2,ok,"1,420"
+meta/muse-ember-1.1:free,524288,524291,28568,Aggregation,42,"24,16396",RLM,1.0,23.92,16184,3646,19830,4,ok,"24,16396"

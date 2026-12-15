@@ -1,0 +1,10 @@
+ROLLBACK id=r-610 incident=i-419 duration_seconds=420
+DEPLOY id=d-173 service=billing version=2.8.1 region=eu-west
+INCIDENT id=i-420 deployment=d-173 severity=major
+ROLLBACK id=r-611 incident=i-420 duration_seconds=90
+DEPLOY id=d-174 service=billing version=2.8.2 region=eu-west
+INCIDENT id=i-421 deployment=d-174 severity=major
+ROLLBACK id=r-612 incident=i-421 duration_seconds=120
+DEPLOY id=d-172 service=billing version=2.8.1 region=us-east
+ROLLBACK id=r-610 incident=i-419 duration_seconds=420
+INCIDENT id=i-419 deployment=d-172 severity=critical

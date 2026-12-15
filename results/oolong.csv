@@ -1,0 +1,11 @@
+model,nominal_context_tokens,estimated_context_tokens,expected_pairs,method,score,seconds,input_tokens,output_tokens,total_tokens,lm_calls_recorded,status
+meta/muse-ember-1.1:free,1024,613,2,ChainOfThought,0.8,69.36,941,26212,27153,1,ok
+meta/muse-ember-1.1:free,1024,613,2,RLM,0.8,95.88,22759,16277,39036,7,ok
+meta/muse-ember-1.1:free,2048,1357,3,ChainOfThought,0.75,138.16,1686,20423,22109,1,ok
+meta/muse-ember-1.1:free,2048,1357,3,RLM,0.50,306.84,43190,47001,90191,8,ok
+meta/muse-ember-1.1:free,4096,2785,15,ChainOfThought,0.846154,146.99,3119,24819,27938,1,ok
+meta/muse-ember-1.1:free,4096,2785,15,RLM,0.800000,212.00,50419,34611,85030,9,ok
+meta/muse-ember-1.1:free,8192,5634,183,ChainOfThought,1.000000,180.03,5983,28992,34975,1,ok
+meta/muse-ember-1.1:free,8192,5634,183,RLM,0.936047,320.28,52940,81800,134740,11,ok
+meta/muse-ember-1.1:free,16384,11516,461,ChainOfThought,0.889103,313.41,11883,57195,69078,1,ok
+meta/muse-ember-1.1:free,16384,11516,461,RLM,0.797323,412.53,63277,78694,141971,8,ok

@@ -1,0 +1,14 @@
+{
+  "log.txt": {
+    "Single-Needle": "2.8.1",
+    "Multi-hop": 420,
+    "Aggregation": [2, 510],
+    "Aggregation_answer_format": "2,510"
+  },
+  "generated_log_seed_42": {
+    "Single-Needle": "2.8.1",
+    "Multi-hop": 420,
+    "Aggregation": [24, 16396],
+    "Aggregation_answer_format": "24,16396"
+  }
+}
